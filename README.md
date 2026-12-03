@@ -19,5 +19,6 @@ Depuis l'hôte il faut entré la commande dans invite de commande windows `ping 
 
 <img width="667" height="235" alt="image" src="https://github.com/user-attachments/assets/f2d0c9ac-3059-4b61-a933-53159dc7532c" />
 
+On observe que 4 paquet de sont envoyé depuis ma machine hôte (windows) jusqu'à ma VM (Linux), aucun paquet n'a été perdu, le temps de réponse (ping) est de moins d'un ms ce qui est normale car les deux "machine" sont en réalités sur le même appareil
  
  

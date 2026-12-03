@@ -10,5 +10,6 @@ La différence entre la configuration Bridged et NAT :
 - Bridge (accès par pont) : la VM va utilisé le même réseau que le PC hôte
  ## Trouver l'ip de la machine hôte et celle de la machine sur la VM
  Pour pouvoir trouver l'ip de notre machine virtuelle il faut utilisé la commande
- 'sudo ifconfig'
+ `sudo ifconfig` (sudo car il faut lancer en mode administrateur)
+ 
  

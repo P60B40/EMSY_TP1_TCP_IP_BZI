@@ -12,17 +12,28 @@ La différence entre les modes NAT et Bridged est la suivante :
 - Bridged (accès par pont) : la machine virtuelle est directement connectée au même réseau que la machine hôte.
  ## Trouver l'ip de la machine hôte et celle de la machine sur la VM
  ### Question 3 Quelle commande est utilisé pour trouver cette information
- Pour pouvoir trouver l'ip de notre machine virtuelle il faut utilisé la commande linux
- `sudo ifconfig` (sudo car il faut lancer en mode administrateur)
+ Pour pouvoir trouver l'ip de notre machine virtuelle il faut utilisé la commande linux `sudo ifconfig` (sudo car il faut lancer en mode administrateur)
  
  <img width="650" height="169" alt="image" src="https://github.com/user-attachments/assets/a5bbdf48-4f4f-4ac1-abae-5bac31b7d30d" />
- 
+
+ Pour trouver celle de l'hôte, sur le terminal windows `ipconfig`
+
+ <img width="696" height="300" alt="image" src="https://github.com/user-attachments/assets/e85a1078-19c3-4ae5-a3bc-649dfa2bb30d" />
+
 ### Question 4 Observation
-l'adresse ip de ma VM est donc : 192.168.230.128 
+- L'adresse IP de ma machine virtuelle est : 192.168.230.128
+- L'adresse IP de la machine hôte est : 192.168.230.1
+
+On constate que les deux machines appartiennent au même réseau, car elles possèdent le même préfixe réseau `192.168.230`. Seul le dernier nombre de l'adresse IP change, ce qui permet d'identifier chaque machine de manière unique sur ce réseau.
+
 ### Question 5 Commande ping et protocole
 Depuis l'hôte il faut entré la commande dans invite de commande windows `ping 192.168.230.128` 
 
 <img width="667" height="235" alt="image" src="https://github.com/user-attachments/assets/f2d0c9ac-3059-4b61-a933-53159dc7532c" />
+
+Depuis la machine virtuelle on utilise la commande `ping 192.168.230.1`
+
+<img width="500" height="357" alt="image" src="https://github.com/user-attachments/assets/240ed580-49f1-483a-9b61-e376d2602ee3" />
 
 Le protocole utilisé est ICMP (Internet Control Message Protocol). La machine hôte envoie un message « Echo Request » et la machine virtuelle répond avec un message « Echo Reply »
 

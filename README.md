@@ -34,4 +34,5 @@ On remarque également les 4 requêtes « Echo Request » envoyées par la machi
 
 Cette capture confirme que le protocole utilisé par la commande `ping` est ICMP (Internet Control Message Protocol).
 
- 
+**Remarque :** Il est important de rappeler que le mot `sudo` doit être placé avant chaque commande exécutée sur la machine virtuelle Linux, car il permet de lancer la commande avec les droits administrateur. Sans ces privilèges, certaines commandes ne fonctionneront pas. 
+## Ouverture d'une session telnet depuis l'hôte

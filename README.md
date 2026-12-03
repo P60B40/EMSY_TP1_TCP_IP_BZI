@@ -2,7 +2,7 @@
 ## Configuration du réseaux entre la VM et l'hôte en NAT
 
 <img width="741" height="431" alt="configuration NAT VM" src="https://github.com/user-attachments/assets/a78cda61-c415-4739-91fe-f040797fe682" />
-
+### Question 1 qu'est ce que la configuration NAT signifie
 Le mode de configuration NAT (Network Address Translation) permet à la machine virtuelle d'accéder au réseau via la machine hôte. VMware crée un réseau privé entre l'hôte et la VM, puis traduit les adresses afin de permettre l'accès au réseau externe (ETML/Internet)
 
 La différence entre les modes NAT et Bridged est la suivante :

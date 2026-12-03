@@ -3,11 +3,12 @@
 
 <img width="741" height="431" alt="configuration NAT VM" src="https://github.com/user-attachments/assets/a78cda61-c415-4739-91fe-f040797fe682" />
 
-Le mode configuration NAT veut dire Network Address Translation, notre machine virtuelle ici agit comme un routeur il va séparer le réseaux "ETML/Internet" et crée un réseau privé.
+Le mode de configuration NAT (Network Address Translation) permet à la machine virtuelle d'accéder au réseau via la machine hôte. VMware crée un réseau privé entre l'hôte et la VM, puis traduit les adresses afin de permettre l'accès au réseau externe (ETML/Internet)
 
-La différence entre la configuration Bridged et NAT : 
-- NAT la VM utilise son propre réseau privé
-- Bridge (accès par pont) : la VM va utilisé le même réseau que le PC hôte
+La différence entre les modes NAT et Bridged est la suivante :
+
+- NAT : la machine virtuelle utilise un réseau privé créé par VMware.
+- Bridged (accès par pont) : la machine virtuelle est directement connectée au même réseau que la machine hôte.
  ## Trouver l'ip de la machine hôte et celle de la machine sur la VM
  Pour pouvoir trouver l'ip de notre machine virtuelle il faut utilisé la commande linux
  `sudo ifconfig` (sudo car il faut lancer en mode administrateur)
@@ -19,12 +20,11 @@ Depuis l'hôte il faut entré la commande dans invite de commande windows `ping 
 
 <img width="667" height="235" alt="image" src="https://github.com/user-attachments/assets/f2d0c9ac-3059-4b61-a933-53159dc7532c" />
 
-On observe que 4 paquet de sont envoyé depuis ma machine hôte (windows) jusqu'à ma VM (Linux), aucun paquet n'a été perdu, le temps de réponse (ping) est de moins d'un ms ce qui est normale car les deux "machine" sont en réalités sur le même appareil.
-le protocole utilisé est ICMP (Internet Control Message Protocol), une requête est envoyé de l'host "echo request" et une réponse est émise par la VM (serveur) "echo reply".
+Le protocole utilisé est ICMP (Internet Control Message Protocol). La machine hôte envoie un message « Echo Request » et la machine virtuelle répond avec un message « Echo Reply »
 
  <img width="600" height="497" alt="image" src="https://github.com/user-attachments/assets/b0bb8578-268f-4c9c-98a0-53730d82a134" />
 
-Avec le programme Wireshark, il est possible de suivre le chemin des paquets envoyer.
+Grâce à Wireshark, il est possible d'observer les paquets ICMP échangés entre la machine hôte et la machine virtuelle et d'analyser les informations contenues dans ceux-ci.
 
 
  

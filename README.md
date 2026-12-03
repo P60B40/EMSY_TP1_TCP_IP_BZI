@@ -26,5 +26,12 @@ Le protocole utilisé est ICMP (Internet Control Message Protocol). La machine h
 
 Grâce à Wireshark, il est possible d'observer les paquets ICMP échangés entre la machine hôte et la machine virtuelle et d'analyser les informations contenues dans ceux-ci. Un filtre permettant de voir uniquement les messages ICMP sera implémenté pour la lisibilité
 
+<img width="1043" height="202" alt="image" src="https://github.com/user-attachments/assets/78ad4644-9426-4e92-af78-c72989b3840c" />
+
+On observe ici deux adresses IP : celle de la machine hôte (192.168.230.1) et celle de la machine virtuelle (192.168.230.128).
+
+On remarque également les 4 requêtes « Echo Request » envoyées par la machine hôte ainsi que les 4 réponses « Echo Reply » retournées par la machine virtuelle.
+
+Cette capture confirme que le protocole utilisé par la commande `ping` est ICMP (Internet Control Message Protocol).
 
  

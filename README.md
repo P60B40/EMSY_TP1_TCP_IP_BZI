@@ -16,6 +16,7 @@ La différence entre les modes NAT et Bridged est la suivante :
  `sudo ifconfig` (sudo car il faut lancer en mode administrateur)
  
  <img width="650" height="169" alt="image" src="https://github.com/user-attachments/assets/a5bbdf48-4f4f-4ac1-abae-5bac31b7d30d" />
+ 
 ### Question 4 Observation
 l'adresse ip de ma VM est donc : 192.168.230.128 
 ### Question 5 Commande ping et protocole

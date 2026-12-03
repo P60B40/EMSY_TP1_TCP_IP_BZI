@@ -24,7 +24,7 @@ Le protocole utilisé est ICMP (Internet Control Message Protocol). La machine h
 
  <img width="600" height="497" alt="image" src="https://github.com/user-attachments/assets/b0bb8578-268f-4c9c-98a0-53730d82a134" />
 
-Grâce à Wireshark, il est possible d'observer les paquets ICMP échangés entre la machine hôte et la machine virtuelle et d'analyser les informations contenues dans ceux-ci.
+Grâce à Wireshark, il est possible d'observer les paquets ICMP échangés entre la machine hôte et la machine virtuelle et d'analyser les informations contenues dans ceux-ci. Un filtre permettant de voir uniquement les messages ICMP sera implémenté pour la lisibilité
 
 
  
